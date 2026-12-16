@@ -70,6 +70,11 @@ internal fun VoiceLibrary(vm: MapViewModel, state: MapUiState) {
     // text + voice speak the same language, not French words read by an English voice). A language
     // with no voice in the catalog gets no nudge: there is nothing below to download.
     val appLang = app.vela.ui.AppLocale.directionsEffective().language
+    // The starred voice of the directions language follows its region (pt: Tugão, pt-BR: Faber).
+    val appLangDefault = remember(appLang) {
+        PiperCatalog.defaultFor(appLang, app.vela.ui.AppLocale.directionsEffective().country).id
+    }
+    fun starred(v: PiperVoice) = if (v.langCode == appLang) v.id == appLangDefault else v.recommended
     val offersAppLang = catalog.any { it.langCode == appLang }
     val hasAppLangVoice = catalog.any { it.langCode == appLang && it.id in installed }
 
@@ -113,7 +118,7 @@ internal fun VoiceLibrary(vm: MapViewModel, state: MapUiState) {
         val group = catalog.filter { it.langCode == lang && matches(it) }.sortedWith(
             compareByDescending<PiperVoice> { it.id in installed }
                 .thenByDescending { it.id == selected }
-                .thenByDescending { it.recommended }
+                .thenByDescending { starred(it) }
                 .thenBy { it.novelty }
                 .thenByDescending { it.quality.ordinal }
                 .thenBy { it.displayName },
@@ -162,6 +167,7 @@ internal fun VoiceLibrary(vm: MapViewModel, state: MapUiState) {
                         v = v,
                         installed = v.id in installed,
                         active = v.id == selected,
+                        starred = starred(v),
                         spokenLang = spokenLang,
                         downloading = state.voiceDownloadingId == v.id,
                         downloadPct = if (state.voiceDownloadingId == v.id) state.voiceDownloadPct ?: 0f else 0f,
@@ -207,6 +213,7 @@ private fun VoiceRow(
     v: PiperVoice,
     installed: Boolean,
     active: Boolean,
+    starred: Boolean, // the recommended voice, for the directions region in its own language
     spokenLang: String, // the language directions are spoken in (the app's)
     downloading: Boolean,
     downloadPct: Float,
@@ -230,7 +237,7 @@ private fun VoiceRow(
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    (if (v.recommended) "★ " else "") + v.displayName,
+                    (if (starred) "★ " else "") + v.displayName,
                     style = MaterialTheme.typography.bodyMedium,
                     fontWeight = if (active) FontWeight.Bold else FontWeight.Medium,
                 )

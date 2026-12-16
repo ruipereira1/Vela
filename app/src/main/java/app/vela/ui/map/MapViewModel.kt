@@ -931,7 +931,8 @@ class MapViewModel @Inject constructor(
                 // The pill downloads the language's recommended voice in one tap (2026-09-28: a
                 // phone switched to Russian mid-session went silent with a hint that only opened the
                 // library). Once it is installed the guide switches to it by itself (voiceFor).
-                val voiceId = if (hasVela) app.vela.core.voice.PiperCatalog.defaultFor(lang).id else null
+                val region = app.vela.ui.AppLocale.directionsEffective().takeIf { it.language == lang }?.country.orEmpty()
+                val voiceId = if (hasVela) app.vela.core.voice.PiperCatalog.defaultFor(lang, region).id else null
                 // It stays until it is answered: without the voice the drive is silent, and the card
                 // shows once per language.
                 viewModelScope.launch(Dispatchers.Main) {
@@ -9826,8 +9827,8 @@ class MapViewModel @Inject constructor(
      *  "Vela voice" and offers a one-tap reinstall when it's missing (user 2026-07-18, after a
      *  crash mid-install left them hunting the list for which voice was the right one). */
     fun defaultVoiceId(): String {
-        val lang = app.vela.ui.AppLocale.directionsEffective().language
-        return if (lang == "en") calibration.current().defaultVoiceId else PiperCatalog.defaultFor(lang).id
+        val loc = app.vela.ui.AppLocale.directionsEffective()
+        return if (loc.language == "en") calibration.current().defaultVoiceId else PiperCatalog.defaultFor(loc.language, loc.country).id
     }
 
     /** Download size (MB) of the voice [downloadPiper] would fetch — so the onboarding prompt shows

@@ -428,6 +428,7 @@ What Vela Maps does today, one line per feature. How each one works is in [SPEC.
   from the phone, such as Google's or Samsung's.
 - The voice follows the directions language. Vela offers a download when a language has no
   voice, and a voice of another language says so on its row.
+- Portuguese has a voice for Portugal (Tugão) and one for Brazil (Faber). Each country gets its own.
 - English voices say about 3,500 place names the local way. A street name in another script takes
   the English name Google's directions give it, else OpenStreetMap's, on screen, on the car and
   aloud, Japanese and Chinese included. Otherwise the voice reads it romanized, except kanji and

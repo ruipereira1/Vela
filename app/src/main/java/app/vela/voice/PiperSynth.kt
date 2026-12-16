@@ -93,7 +93,12 @@ class PiperSynth @Inject constructor(
     override fun voiceFor(lang: String): Boolean {
         val selected = VelaPiper.selectedVoiceId(context)
         val want = if (selected?.substringBefore('_') == lang) null
-            else VelaPiper.installedVoiceIds(context).firstOrNull { it.substringBefore('_') == lang } ?: return false
+            else VelaPiper.installedVoiceIds(context).filter { it.substringBefore('_') == lang }.let { ids ->
+                // Two countries can share a language (pt_PT, pt_BR): take the directions region's own.
+                val loc = app.vela.ui.AppLocale.directionsEffective()
+                val own = app.vela.core.voice.PiperCatalog.defaultFor(lang, if (loc.language == lang) loc.country else "").id
+                ids.firstOrNull { it == own } ?: ids.firstOrNull()
+            } ?: return false
         if (VelaPiper.languageOverride != want) {
             VelaPiper.languageOverride = want
             reloadVoice()

@@ -10201,9 +10201,10 @@ the process alone; an engine already started is left alone (`VoiceGuide.initedFo
 - A Piper voice speaks one language. When `NeuralSynth.voiceLanguage` differs from the text's,
   `VoiceGuide` asks `NeuralSynth.voiceFor(lang)`, which loads an installed voice of that language
   (`VelaPiper.languageOverride`, never persisted, cleared when guidance returns to the
-  selection's language). Failing that, a system TTS in that language speaks. Failing that, it
+  selection's language), the directions region's default first when two are installed. Failing that, a system TTS in that language speaks. Failing that, it
   stays silent and fires `langUnavailable`, whose card offers a one-tap download of the
   language's recommended voice (`PiperCatalog.defaultFor`, `MapUiState.statusVoiceDownloadId`),
+  or the directions region's own voice where `PiperCatalog.REGIONAL_DEFAULTS` names one,
   its button "Download Vela voice (67 MB)" (`voiceDownloadLabel`): the speaker's name is for the
   voice library. The card shows once per language and stays until it is answered, since the drive
   is silent until then.
@@ -10480,7 +10481,11 @@ Thai, because `SearchParser` has no Thai open and closed words yet. Estonian (`e
 partial translations from Weblate and English spoken guidance. Romanian (`ro`) has a partial translation, its own
 spoken guidance (`RoNavStrings`) and the Mihai Piper voice. Persian (`fa`) has the full interface,
 its own spoken guidance (`FaNavStrings`, Persian digits) and the Ganji Adabi Piper voice; like Thai,
-Google is asked in English. Hebrew and Persian lay out right to left: `MainActivity` also
+Google is asked in English. Portuguese has one voice per country: `pt` (European) recommends
+Tugão (`pt_PT-tugao-medium`, the one European Portuguese Piper voice, CC0, espeak `pt`), and a
+`pt-BR` directions locale, picked or from a Brazilian phone, gets Faber (`pt_BR-faber-medium`)
+through `PiperCatalog.REGIONAL_DEFAULTS`. The voice library stars the region's voice in the
+directions language. Hebrew and Persian lay out right to left: `MainActivity` also
 provides `LocalLayoutDirection` from the app locale. Vazirmatn ships as a font choice (`AppFont`).
 
 `AppLocale` holds the language (empty means follow the system). `AppLocale.wrap` puts the

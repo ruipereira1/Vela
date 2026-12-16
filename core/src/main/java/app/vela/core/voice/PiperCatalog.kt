@@ -58,9 +58,17 @@ object PiperCatalog {
     )
 
     /** The recommended default voice for a language code (used to auto-suggest a voice for the app
-     *  locale). Falls back to the English default when a language has no curated voice. */
-    fun defaultFor(langCode: String): PiperVoice =
-        ALL.firstOrNull { it.langCode == langCode && it.recommended } ?: byId(VelaPiper.DEFAULT_VOICE_ID)!!
+     *  locale), or for a [region] in [REGIONAL_DEFAULTS] when the language's default would sound
+     *  foreign there. Falls back to the English default when a language has no curated voice. */
+    fun defaultFor(langCode: String, region: String = ""): PiperVoice =
+        REGIONAL_DEFAULTS["${langCode}_${region.uppercase()}"]?.let(::byId)
+            ?: ALL.firstOrNull { it.langCode == langCode && it.recommended } ?: byId(VelaPiper.DEFAULT_VOICE_ID)!!
+
+    /** The voice a country gets in place of its language's recommended one. Portuguese: `pt` is
+     *  European Portuguese (values-pt), so Tugão is the language default and Brazil gets Faber. */
+    private val REGIONAL_DEFAULTS: Map<String, String> = mapOf(
+        "pt_BR" to "pt_BR-faber-medium",
+    )
 
     /** Curated Piper voices worth offering for spoken navigation. `recommended` = the best voice for
      *  its language (the auto-suggested default; the ★-marked, top-of-group one). */
@@ -102,8 +110,10 @@ object PiperCatalog {
         PiperVoice("es_MX-claude-high", "Claude", VoiceGender.FEMALE, VoiceQuality.HIGH, 115, 1, "Voz mexicana de alta calidad"),
         // ── Italiano ──
         PiperVoice("it_IT-paola-medium", "Paola", VoiceGender.FEMALE, VoiceQuality.MEDIUM, 67, 1, "Voce italiana chiara", recommended = true),
-        // ── Português (Brasil) ──
-        PiperVoice("pt_BR-faber-medium", "Faber", VoiceGender.MALE, VoiceQuality.MEDIUM, 67, 1, "Voz brasileira clara", recommended = true),
+        // ── Português ── (Tugão is the one European Portuguese Piper voice; CC0, espeak `pt`.
+        // Brazil gets Faber through REGIONAL_DEFAULTS.)
+        PiperVoice("pt_PT-tugao-medium", "Tugão", VoiceGender.MALE, VoiceQuality.MEDIUM, 67, 1, "Voz portuguesa europeia, clara", recommended = true),
+        PiperVoice("pt_BR-faber-medium", "Faber", VoiceGender.MALE, VoiceQuality.MEDIUM, 67, 1, "Voz brasileira clara"),
         PiperVoice("pt_BR-cadu-medium", "Cadu", VoiceGender.MALE, VoiceQuality.MEDIUM, 67, 1, "Voz masculina brasileira"),
         // ── Nederlands ──
         PiperVoice("nl_NL-alex-medium", "Alex", VoiceGender.MALE, VoiceQuality.MEDIUM, 67, 1, "Heldere Nederlandse stem", recommended = true),

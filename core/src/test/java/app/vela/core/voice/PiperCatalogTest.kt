@@ -87,4 +87,20 @@ class PiperCatalogTest {
             assertEquals("${v.id} gender/speaker agreement", v.gender == VoiceGender.MULTI, v.numSpeakers > 1)
         }
     }
+
+    @Test fun `portuguese follows the country`() {
+        // values-pt is European Portuguese: the language default is the Portugal voice.
+        assertEquals("pt_PT-tugao-medium", PiperCatalog.defaultFor("pt").id)
+        assertEquals("pt_PT-tugao-medium", PiperCatalog.defaultFor("pt", "PT").id)
+        assertEquals("pt_BR-faber-medium", PiperCatalog.defaultFor("pt", "BR").id)
+        assertEquals("pt_BR-faber-medium", PiperCatalog.defaultFor("pt", "br").id)
+        val pt = PiperCatalog.byId("pt_PT-tugao-medium")!!
+        assertEquals("pt", pt.langCode)
+        assertEquals("PT", pt.region)
+    }
+
+    @Test fun `a region with no voice of its own gets the language default`() {
+        assertEquals("fr_FR-siwis-medium", PiperCatalog.defaultFor("fr", "CA").id)
+        assertEquals("es_ES-davefx-medium", PiperCatalog.defaultFor("es", "MX").id)
+    }
 }
