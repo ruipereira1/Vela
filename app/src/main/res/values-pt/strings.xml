@@ -16,7 +16,7 @@
     <string name="settings_units_metric">Métrico (quilómetros, metros)</string>
     <string name="settings_language">Idioma</string>
     <string name="settings_follow_system_language">Seguir o idioma do sistema</string>
-    <string name="settings_language_hint">Muda o idioma da app e das indicações faladas. Escolhe uma voz correspondente na biblioteca de vozes.</string>
+    <string name="settings_language_hint">Muda o idioma da app e das indicações faladas. Escolha uma voz correspondente na biblioteca de vozes.</string>
     <string name="settings_search">Pesquisa</string>
     <string name="settings_voice_search_toggle">Microfone de pesquisa por voz</string>
     <string name="settings_voice_search_hint">Mostra um microfone na barra de pesquisa para ditar a pesquisa.</string>
@@ -53,7 +53,7 @@
     <string name="settings_keep_screen_on_hint">Mantém o ecrã aceso durante a navegação.</string>
     <string name="settings_map">Mapa</string>
     <string name="settings_live_traffic">Camada de trânsito em direto</string>
-    <string name="settings_live_traffic_hint">Sombreia as estradas conforme o trânsito ao explorar. A navegação já colore a tua rota pelo trânsito.</string>
+    <string name="settings_live_traffic_hint">Sombreia as estradas conforme o trânsito ao explorar. A navegação já colore a sua rota pelo trânsito.</string>
     <string name="settings_transit_layer">Destacar linhas de transporte</string>
     <string name="settings_transit_layer_hint">Desenhar as linhas de comboio e metro no mapa.</string>
     <string name="settings_read_all_reviews">Botão “Ler todas as avaliações”</string>
@@ -113,12 +113,12 @@
     <string name="settings_no_saved_places">Ainda sem locais guardados</string>
     <string name="settings_export">Exportar</string>
     <string name="settings_import">Importar</string>
-    <string name="settings_data_privacy_hint">A Vela fala com os endpoints públicos do Google diretamente deste aparelho: sem backend, sem conta, sem chave de API. O Google vê o teu IP, a pesquisa e a área do mapa, não quem és.</string>
+    <string name="settings_data_privacy_hint">A Vela fala com os endpoints públicos do Google diretamente deste aparelho: sem backend, sem conta, sem chave de API. O Google vê o seu IP, a pesquisa e a área do mapa, não quem és.</string>
     <string name="settings_privacy_button">Que dados a Google recebe</string>
     <string name="settings_google_free">Usar a Vela sem a Google</string>
     <string name="settings_google_free_hint">Nada é enviado para a Google. A pesquisa utiliza o OpenStreetMap e as suas regiões descarregadas, os locais no mapa provêm dos dados do próprio Vela e as rotas provêm do router aberto, sem tráfego em tempo real. Perde avaliações, fotos, horário de funcionamento do Google, previsão de chegada em tempo real, Street View e as imagens de satélite ampliadas. As rotas de transporte público vêm do planeador aberto. As regiões descarregadas continuam a funcionar totalmente offline.</string>
     <string name="settings_diagnostics">Diagnóstico</string>
-    <string name="settings_diagnostics_hint">Desligado por predefinição. Ligado, a Vela mantém um pequeno registo local que podes exportar e entregar a um programador. Nada é enviado, e desligar apaga-o.</string>
+    <string name="settings_diagnostics_hint">Desligado por predefinição. Ligado, a Vela mantém um pequeno registo local que pode exportar e entregar a um programador. Nada é enviado, e desligar apaga-o.</string>
     <string name="settings_share_diagnostics">Partilhar diagnóstico</string>
     <string name="settings_diag_nothing">Ainda nada registado, use a aplicação e depois exporte.</string>
     <string name="settings_diag_export">Exportar sessão de depuração</string>
@@ -186,8 +186,8 @@
     <string name="place_close">Fechar</string>
     <string name="place_permanently_closed">Fechado permanentemente</string>
     <string name="place_temporarily_closed">Fechado temporariamente</string>
-    <string name="map_voice_downloading">Baixando a voz Vela · %1$d %%</string>
-    <string name="map_voice_installing">Instalando a voz Vela…</string>
+    <string name="map_voice_downloading">A transferir a voz Vela · %1$d %%</string>
+    <string name="map_voice_installing">A instalar a voz Vela…</string>
     <string name="map_region_downloading">A transferir rotas de %1$s · %2$d%%</string>
     <!-- format -->
     <string name="map_region_places_downloading">A guardar locais de %1$s para pesquisa offline · %2$d%%</string>
@@ -225,10 +225,10 @@
     <string name="place_move_stop_down">Mover paragem para baixo</string>
     <string name="place_remove_stop">Remover paragem</string>
     <string name="place_add_stop">Adicionar paragem</string>
-    <string name="stops_editor_title">Paradas</string>
-    <string name="stops_edit">Editar paradas</string>
-    <string name="steps_stop_at">Parada: %1$s</string>
-    <string name="steps_stop">Parada</string>
+    <string name="stops_editor_title">Paragens</string>
+    <string name="stops_edit">Editar paragens</string>
+    <string name="steps_stop_at">Paragem: %1$s</string>
+    <string name="steps_stop">Paragem</string>
     <string name="stops_drag_reorder">Arraste para reordenar</string>
     <string name="place_change_destination">Alterar destino</string>
     <string name="place_swap_start_destination">Trocar partida e destino</string>
@@ -290,7 +290,7 @@
     <string name="place_link_copied">Link copiado</string>
     <string name="place_share_gmaps_link">Ligação do Google Maps</string>
     <string name="place_share_map_pin">Marcador de mapa (geo:)</string>
-    <string name="place_open_other_app">Abrir em outro app de mapas</string>
+    <string name="place_open_other_app">Abrir noutra app de mapas</string>
     <string name="place_share_coordinates">Coordenadas</string>
     <string name="place_copy_coordinates">Copiar coordenadas</string>
     <string name="place_coordinates_copied">Coordenadas copiadas</string>
@@ -369,7 +369,7 @@
     <string name="root_voice_download">Transferir voz Vela</string>
     <string name="root_voice_use_system">Usar voz do sistema</string>
     <string name="nav_maneuver_continue">Continuar</string>
-    <string name="nav_gps_lost">Procurando sinal de GPS…</string>
+    <string name="nav_gps_lost">A procurar sinal de GPS…</string>
     <string name="nav_compound_then">depois</string>
     <string name="nav_preview_tap_resume">Pré-visualização, toque para retomar</string>
     <string name="nav_rerouting">a recalcular…</string>
@@ -405,7 +405,7 @@
     <string name="search_settings_cd">Definições</string>
     <string name="mapvm_shortcut_set">%1$s definido como %2$s</string>
     <string name="mapvm_search_needs_recalibration">A pesquisa precisa de recalibração: %1$s</string>
-    <string name="mapvm_offline_no_data">Você está offline. Baixe uma área em Configurações ▸ Offline para pesquisar sem conexão.</string>
+    <string name="mapvm_offline_no_data">Está offline. Transfira uma área em Definições ▸ Offline para pesquisar sem ligação.</string>
     <string name="mapvm_offline_no_match">Sem resultados offline para \"%1$s\" na sua área guardada. A pesquisa offline abrange os locais do OpenStreetMap que transferiu.</string>
     <string name="mapvm_no_results">Nenhum resultado para \"%1$s\".</string>
     <!-- format -->
@@ -476,7 +476,7 @@
     <string name="mapvm_resume_waiting_gps">A aguardar o GPS para retomar a navegação…</string>
     <string name="mapvm_resume_failed">Não foi possível retomar a navegação</string>
     <string name="update_available_title">O Vela %1$s está disponível</string>
-    <string name="update_downloading">Transferindo… %1$d%%</string>
+    <string name="update_downloading">A transferir… %1$d%%</string>
     <string name="update_later">Agora não</string>
     <string name="update_install">Atualizar</string>
     <string name="update_download_failed">A transferência da atualização falhou. Tente de novo mais tarde.</string>
@@ -487,15 +487,15 @@
     <string name="settings_update_auto">Procurar atualizações ao iniciar</string>
     <string name="settings_update_auto_hint">Verifica o GitHub cerca de uma vez por dia e propõe versões mais recentes. Desliga se atualizas pelo Obtainium.</string>
     <string name="settings_update_check_now">Procurar atualizações</string>
-    <string name="settings_update_checking">Verificando…</string>
-    <string name="settings_update_none">Você está na versão mais recente.</string>
+    <string name="settings_update_checking">A verificar…</string>
+    <string name="settings_update_none">Tem a versão mais recente.</string>
     <string name="settings_place_pages">Páginas de locais</string>
     <plurals name="place_transit_stops">
         <item quantity="one">%1$d paragem</item>
         <item quantity="many">%1$d paragens</item>
-        <item quantity="other">%1$d paradas</item>
+        <item quantity="other">%1$d paragens</item>
     </plurals>
-    <string name="place_transit_stop_id">Parada %1$s</string>
+    <string name="place_transit_stop_id">Paragem %1$s</string>
     <!-- format -->
     <string name="place_transit_tickets">Bilhetes e info</string>
     <string name="route_detail_unavailable">Detalhes da linha indisponíveis</string>
@@ -506,7 +506,7 @@
     <!-- format -->
     <string name="place_transit_more_times">mais %1$d</string>
     <!-- format -->
-    <string name="place_transit_view_stops">Paradas</string>
+    <string name="place_transit_view_stops">Paragens</string>
     <string name="place_transit_live">Ao vivo</string>
     <string name="place_transit_scheduled">Programado</string>
     <string name="place_transit_cancelled">Cancelado</string>
@@ -529,7 +529,7 @@
     <string name="place_last_available">Último disponível</string>
     <!-- Android Auto -->
     <string name="car_search">Pesquisar</string>
-    <string name="car_search_hint">Digite para pesquisar um destino</string>
+    <string name="car_search_hint">Escreva para pesquisar um destino</string>
     <string name="car_go">Ir</string>
     <string name="car_end">Terminar</string>
     <string name="car_mute">Silenciar</string>
@@ -578,7 +578,7 @@
     <string name="map_list_saved">“%1$s” guardada nas suas listas</string>
     <string name="settings_update_nightly">Incluir compilações nightly</string>
     <string name="settings_update_nightly_hint">Atualizar para a nightly mais recente (pré-lançamento) em vez de apenas versões estáveis. As nightly são mais recentes mas menos testadas.</string>
-    <string name="settings_lists_export_hint">Faça uma cópia das suas listas num ficheiro ou restaure-as noutro dispositivo. A opção de importação também aceita listas da pasta \"Salvos\" do Google Takeout (um ficheiro CSV por lista); cada local nela é pesquisado, pelo que é necessária uma ligação.</string>
+    <string name="settings_lists_export_hint">Faça uma cópia das suas listas num ficheiro ou restaure-as noutro dispositivo. A opção de importação também aceita listas da pasta \"Guardados\" do Google Takeout (um ficheiro CSV por lista); cada local nela é pesquisado, pelo que é necessária uma ligação.</string>
     <string name="settings_lists_imported">%1$d lista(s) importada(s)</string>
     <string name="settings_places_imported">%1$d local(is) importado(s)</string>
     <!-- format -->
@@ -603,9 +603,9 @@
     <string name="voice_capture_done">Concluído</string>
     <string name="mapvm_asr_ready">A voz Vela está pronta</string>
     <string name="mapvm_asr_download_failed">Não foi possível transferir o modelo de voz. Verifica a ligação e tenta novamente.</string>
-    <string name="mapvm_closing_soon">%1$s fecha às %2$s e você chega por volta das %3$s</string>
+    <string name="mapvm_closing_soon">%1$s fecha às %2$s e chega por volta das %3$s</string>
     <!-- format -->
-    <string name="mapvm_closing_before_arrival">%1$s fecha às %2$s, antes de você chegar por volta das %3$s</string>
+    <string name="mapvm_closing_before_arrival">%1$s fecha às %2$s, antes de chegar, por volta das %3$s</string>
     <!-- format -->
     <string name="settings_voice_search_model">Voz Vela</string>
     <string name="settings_voice_search_model_hint">A voz Vela transforma a fala numa pesquisa diretamente no telemóvel: sem outra app e sem enviar nada. Transferência única de %1$d MB.</string>
@@ -621,20 +621,20 @@
     <string name="settings_voice_search_engine_default">Padrão do Android</string>
     <string name="settings_voice_search_engine_system">Outra app de voz</string>
     <string name="map_asr_offer_title">Pesquisa por voz</string>
-    <string name="map_asr_offer_body">Transfere a voz Vela para ditar as tuas pesquisas. Corre inteiramente no telemóvel e não envia nada.</string>
+    <string name="map_asr_offer_body">Transfere a voz Vela para ditar as suas pesquisas. Corre inteiramente no telemóvel e não envia nada.</string>
     <string name="nav_precise_title">Localização precisa necessária</string>
-    <string name="nav_precise_body">A navegação segue você pelo GPS, o que exige a localização precisa. No momento o Vela só conhece a sua área aproximada.</string>
+    <string name="nav_precise_body">A navegação segue-o pelo GPS, o que exige a localização precisa. Neste momento, o Vela só conhece a sua área aproximada.</string>
     <string name="nav_precise_allow">Permitir precisa</string>
     <string name="nav_precise_toast">A navegação precisa da localização precisa</string>
     <string name="loc_off_title">A localização está desligada</string>
-    <string name="loc_off_body">A Vela não tem acesso à localização. Podes permitir nas definições do sistema.</string>
+    <string name="loc_off_body">A Vela não tem acesso à localização. Pode permiti-la nas definições do sistema.</string>
     <string name="loc_off_settings">Abrir definições</string>
     <string name="loc_approx_title">Localização aproximada</string>
-    <string name="loc_approx_body">O Vela só conhece a sua área aproximada, não onde você está. O mapa mostra um círculo largo em vez de um ponto, e a navegação não vai funcionar. Você pode mudar para a localização precisa quando quiser.</string>
+    <string name="loc_approx_body">O Vela só conhece a sua área aproximada, não onde está. O mapa mostra um círculo largo em vez de um ponto, e a navegação não vai funcionar. Pode mudar para a localização precisa quando quiser.</string>
     <string name="loc_approx_allow">Permitir precisa</string>
     <string name="loc_approx_keep">Manter aproximada</string>
     <string name="notif_ask_title">Pular as notificações?</string>
-    <string name="notif_ask_body">A navegação mantém a próxima curva numa notificação, para as instruções ficarem com você com a tela apagada ou em outro app. Sem ela, as instruções só aparecem dentro do Vela.</string>
+    <string name="notif_ask_body">A navegação mantém a próxima curva numa notificação, para as instruções continuarem visíveis com o ecrã desligado ou noutra app. Sem ela, as instruções só aparecem dentro do Vela.</string>
     <string name="notif_ask_allow">Permitir</string>
     <string name="notif_ask_skip">Pular</string>
     <string name="place_time_past_toast">Esse horário já passou. Definido para agora.</string>
@@ -692,9 +692,9 @@
     <string name="place_review_less">Menos</string>
     <string name="settings_traffic_lights">Semáforos e sinais de paragem nas indicações</string>
     <string name="settings_traffic_lights_hint">Nomeia o semáforo ou o sinal de paragem na hora de virar: \"no semáforo, vire à direita\", \"no sinal de paragem, vire à esquerda\". Não em todos os idiomas.</string>
-    <string name="map_asr_downloading">Baixando o micro Vela Voice · %1$d %%</string>
-    <string name="map_asr_installing">Instalando o micro Vela Voice…</string>
-    <string name="map_asr_waiting">Micro Vela Voice · aguardando a voz Vela</string>
+    <string name="map_asr_downloading">A transferir o micro Vela Voice · %1$d %%</string>
+    <string name="map_asr_installing">A instalar o micro Vela Voice…</string>
+    <string name="map_asr_waiting">Micro Vela Voice · à espera da voz Vela</string>
     <string name="mapscreen_filter_top_rated">4,0★</string>
     <string name="mapscreen_section_recent_searches">Pesquisas recentes</string>
     <string name="mapscreen_clear_recent_searches">Limpar pesquisas recentes</string>
@@ -715,10 +715,10 @@
     <string name="root_offline_title">Mapas offline</string>
     <string name="root_offline_body">O Vela obtém locais, pesquisa e direções do Google, por isso sem sinal só funcionam as áreas que transferiu. Configure uma área agora para ficar coberto quando perder a rede.</string>
     <string name="root_offline_setup">Configurar offline</string>
-    <string name="mapvm_stop_added">Parada adicionada</string>
+    <string name="mapvm_stop_added">Paragem adicionada</string>
     <string name="shortcut_home">Casa</string>
     <string name="shortcut_work">Trabalho</string>
-    <string name="settings_asr_engines_hint">A fala vira pesquisa no telefone. Nada e enviado. Escolha o motor do microfone.</string>
+    <string name="settings_asr_engines_hint">A fala é convertida em pesquisa no telemóvel. Nada é enviado. Escolha o motor do microfone.</string>
     <string name="settings_asr_engine_meta">%1$s · %2$d MB</string>
     <!-- format -->
     <string name="settings_asr_langs_whisper">Todos os idiomas suportados pelo Vela</string>
@@ -1046,7 +1046,7 @@
     <string name="settings_reviews_on_tap">Carregar avaliações só quando eu tocar</string>
     <string name="settings_reviews_on_tap_hint">O local mostra um botão Mostrar avaliações em vez de carregá-las. As avaliações são o maior pedido ao Google na página de um local.</string>
     <string name="settings_route_traffic_on_tap">Trânsito ao vivo só quando eu tocar</string>
-    <string name="settings_route_traffic_on_tap_hint">As rotas vêm só do roteador aberto até você tocar em Mostrar trânsito na lista de rotas. Até lá, os tempos são sem trânsito.</string>
+    <string name="settings_route_traffic_on_tap_hint">As rotas vêm só do motor de rotas aberto até tocar em Mostrar trânsito na lista de rotas. Até lá, os tempos são sem trânsito.</string>
     <string name="place_show_reviews">Mostrar avaliações</string>
     <string name="place_traffic_not_loaded">Tempos sem trânsito ao vivo.</string>
     <string name="place_show_traffic">Mostrar trânsito</string>
@@ -1055,7 +1055,7 @@
     <string name="place_tab_photos">Fotos</string>
     <string name="place_photos_all">Todas</string>
     <string name="settings_photos_on_tap">Carregar fotos só quando eu tocar</string>
-    <string name="settings_photos_on_tap_hint">O local mostra um botão Mostrar fotos em vez de carregá-las. Economiza um pedido ao Google por local.</string>
+    <string name="settings_photos_on_tap_hint">O local mostra um botão Mostrar fotos em vez de as carregar. Poupa um pedido ao Google por local.</string>
     <string name="settings_details_retry">Esperar pelos horários de pico</string>
     <string name="settings_details_retry_hint">O Google costuma omitir os horários de pico na primeira resposta, então o Vela pergunta de novo até duas vezes. Desligado = um pedido por local, e os horários de pico podem faltar.</string>
     <string name="place_show_photos">Mostrar fotos</string>
@@ -1066,7 +1066,7 @@
     <string name="place_updates_all">Ver as %1$d novidades</string>
     <!-- format -->
     <string name="settings_nav_north_up">Iniciar viagens com o norte para cima</string>
-    <string name="settings_nav_north_up_hint">O mapa fica plano e com o norte para cima enquanto você dirige. Toque na bússola durante a viagem para alternar.</string>
+    <string name="settings_nav_north_up_hint">O mapa fica plano e com o norte para cima enquanto conduz. Toque na bússola durante a viagem para alternar.</string>
     <string name="settings_puck_shape">Ícone de navegação</string>
     <string name="settings_puck_shape_arrow">Seta</string>
     <string name="settings_puck_shape_car">Carro</string>
@@ -1214,8 +1214,8 @@
     <string name="car_work">Trabalho</string>
     <string name="car_settings">Definições</string>
     <string name="car_setting_voice">Instruções por voz</string>
-    <string name="car_setting_avoid_tolls">Evitar pedágios</string>
-    <string name="car_setting_avoid_highways">Evitar rodovias</string>
+    <string name="car_setting_avoid_tolls">Evitar portagens</string>
+    <string name="car_setting_avoid_highways">Evitar autoestradas</string>
     <string name="car_setting_avoid_ferries">Evitar balsas</string>
     <string name="car_location_title">Permitir localização</string>
     <string name="car_location_body">A Vela precisa dela para mostrar onde está e dar indicações</string>
@@ -1344,8 +1344,8 @@
     <string name="settings_start_view_last">Onde fiquei no mapa</string>
     <string name="settings_start_view_place">Um local à minha escolha</string>
     <string name="settings_start_view_use_current">Usar a visão actual de mapa</string>
-    <string name="settings_start_view_hint">O mapa é apresentado ao iniciar o Vela. No modo de condução, o mapa é o único elemento presente no ecrã, seja para um telemóvel ou tablet montado. Os links de outras aplicações ainda abrem em um local separado.</string>
-    <string name="settings_start_view_saved">Vela abre nesta vista.</string>
+    <string name="settings_start_view_hint">O mapa é apresentado ao iniciar o Vela. No modo de condução, o mapa é o único elemento presente no ecrã, seja para um telemóvel ou tablet montado. Os links de outras aplicações ainda abrem num local separado.</string>
+    <string name="settings_start_view_saved">O Vela abre nesta vista.</string>
     <string name="nav_bar_trip">Viagem %1$s · %2$s</string>
     <string name="nav_bar_your_stop">A sua paragem</string>
     <string name="nav_bar_stop_cd">%1$s e %2$s para %3$s, chegada às %4$s. Viagem completa %5$s e %6$s, chegada às %7$s.</string>
@@ -1360,10 +1360,10 @@
     <string name="nav_voice_button">Direções faladas: ativas, só alertas or desligadas</string>
     <string name="welcome_feature_private_body">Sem conta, sem publicidade, sem telemetria, e sem servidor Vela.</string>
     <string name="welcome_continue">Continuar</string>
-    <string name="welcome_cameras_title">Câmeras de matrícula</string>
+    <string name="welcome_cameras_title">Câmaras de matrícula</string>
     <string name="welcome_cameras_intro">Este emblema identifica um leitor de matrículas Flock ou outro similar no mapa. A Vela pode também:</string>
-    <string name="camera_badge_plate">Marcador de câmera de matrícula</string>
-    <string name="camera_badge_speed">Marcador de câmera de velocidade</string>
+    <string name="camera_badge_plate">Marcador de câmara de matrícula</string>
+    <string name="camera_badge_speed">Marcador de câmara de velocidade</string>
     <string name="welcome_cameras_avoid">Contorná-los</string>
     <string name="welcome_cameras_warn">Avise-me ao aproximar-me</string>
     <string name="welcome_google_customize">Escolher para que o Google será usado</string>
@@ -1496,7 +1496,7 @@
     <string name="settings_bike_share_layer">Estações de partilha de bicicletas</string>
     <string name="settings_bike_share_layer_hint">Apresenta estações de partilha de bicicletas com as respetivas bicicletas disponíveis, através do serviço aberto Transitous. Toque numa estação para ver os suportes livres. As contagens são atualizadas a cada minuto enquanto o Vela estiver aberta.</string>
     <string name="settings_gyro_turn">Virar a seta com o giroscópio</string>
-    <string name="settings_gyro_turn_hint">Durante a condução a seta vira quando o telefone sente o carro virar, mantendo se alinhada com o traçado da estrada. Desativado, segue a estrada ligeiramente à frente.</string>
+    <string name="settings_gyro_turn_hint">Durante a condução a seta vira quando o telemóvel sente o carro virar, mantendo-se alinhada com o traçado da estrada. Desativado, segue a estrada ligeiramente à frente.</string>
     <string name="settings_offline_route_strip">Guardar o mapa ao longo do percurso</string>
     <string name="toll_warn_continue">Continuar</string>
     <string name="settings_flock_route_alert_hint">Mostra quantas câmaras de matrícula cada percurso passa e coloca em primeiro a que tiver menos, se não adicionar mais de 10 minutos (menos em viagens curtas). Um percurso que guardou permanece em primeiro. Desativado por padrão.</string>
@@ -1559,8 +1559,8 @@
     <string name="settings_auto_parking_bt">Também quando o Bluetooth do carro se desconecta</string>
     <string name="settings_auto_parking_bt_hint">Pede Dispositivos próximos, para distinguir o seu carro dos auriculares, e localização o tempo todo, para funcionar com a Vela fechada.</string>
     <string name="settings_auto_parking_bt_denied">Sem Dispositivos próximos, a Vela não consegue distinguir o Bluetooth do seu carro dos auriculares.</string>
-    <string name="settings_turn_with_travel">Girar o mapa enquanto conduz</string>
-    <string name="settings_turn_with_travel_hint">Sem percurso, o mapa gira para a sua direção quando se move a velocidade de condução. Se desativado, mantém-se com norte em cima até o girar.</string>
+    <string name="settings_turn_with_travel">Rodar o mapa enquanto conduz</string>
+    <string name="settings_turn_with_travel_hint">Sem percurso, o mapa roda para a sua direção quando se move a velocidade de condução. Se desativado, mantém-se com norte em cima até o rodar.</string>
     <string name="settings_car_lanes">Orientação de faixas no ecrã do carro</string>
     <string name="settings_car_lanes_hint">Se desativado, o cartão de curva do carro omite as setas de faixa, por isso não cresce à medida que a curva se aproxima. O telemóvel continua a mostrá-las.</string>
     <string name="settings_house_numbers_furthest">Mais afastado (mais lento em grandes cidades)</string>
@@ -1597,13 +1597,13 @@
     <string name="settings_map_key_pan_down">Tecla para mover para baixo</string>
     <string name="settings_map_key_pan_left">Tecla para mover para a esquerda</string>
     <string name="settings_map_key_pan_right">Tecla para mover para a direita</string>
-    <string name="settings_map_key_rotate_ccw">Tecla para girar em sentido antihorário</string>
-    <string name="settings_map_key_rotate_cw">Tecla para girar em sentido horário</string>
+    <string name="settings_map_key_rotate_ccw">Tecla para rodar no sentido anti-horário</string>
+    <string name="settings_map_key_rotate_cw">Tecla para rodar no sentido horário</string>
     <string name="settings_map_key_select">Tecla de seleção</string>
     <string name="settings_map_keys_keypad">Usar o esquema do teclado numérico</string>
     <string name="settings_map_keys_crosshair">Mostrar a mira</string>
     <string name="settings_map_keys_crosshair_hint">Marca onde a tecla de seleção toca enquanto usa as teclas do mapa, e desvanece alguns segundos após a última.</string>
-    <string name="settings_map_keys_hint">Teclas que controlam o mapa de qualquer lugar nele. O esquema do teclado numérico: 1 afasta, 3 aproxima, 2 move para cima, 8 para baixo, 4 para a esquerda, 6 para a direita, 7 gira em sentido horário, 9 em sentido antihorário, e 5 seleciona o que está por baixo da mira no centro do mapa. Mantenha 5 premido para largar um alfinete. Num campo de texto as teclas continuam a escrever.</string>
+    <string name="settings_map_keys_hint">Teclas que controlam o mapa de qualquer lugar nele. O esquema do teclado numérico: 1 afasta, 3 aproxima, 2 move para cima, 8 para baixo, 4 para a esquerda, 6 para a direita, 7 roda no sentido horário, 9 no sentido anti-horário, e 5 seleciona o que está por baixo da mira no centro do mapa. Mantenha 5 premido para largar um alfinete. Num campo de texto as teclas continuam a escrever.</string>
     <string name="settings_toll_option">Opção de percurso sem portagens</string>
     <string name="settings_toll_option_hint">Ao planear uma condução, pede também o mesmo trajeto com portagens evitadas. Se o percurso mais rápido for diferente, é marcado como Pode ter portagens e o percurso sem portagens é listado ao lado, cada um com o seu tempo e distância. Um pedido de direções a mais por viagem.</string>
     <string name="route_may_have_tolls">Pode ter portagens</string>
@@ -1625,7 +1625,7 @@
     <string name="settings_toll_transponder_hint">Sem ele, uma portagem mostrada num percurso inclui a taxa de uma viagem facturada à sua matrícula.</string>
     <string name="mapscreen_vela_voice">Voz da Vela</string>
     <string name="settings_limit_drop_alert">Avisar antes de o limite de velocidade cair</string>
-    <string name="settings_limit_drop_alert_hint">Mostra um cartão antes de o limite indicado no seu percurso cair bruscamente, até um quilômetro à frente a velocidade de autoestrada, e marca-o na barra da estrada à frente. Uma vez por queda, e não quando já está suficientemente lento.</string>
+    <string name="settings_limit_drop_alert_hint">Mostra um cartão antes de o limite indicado no seu percurso cair bruscamente, até um quilómetro à frente a velocidade de autoestrada, e marca-o na barra da estrada à frente. Uma vez por queda, e não quando já está suficientemente lento.</string>
     <string name="settings_limit_drop_min">Avisar para uma queda de pelo menos</string>
     <string name="settings_limit_drop_voice">Dizer em voz alta</string>
     <string name="settings_limit_drop_voice_hint">Também diz o novo limite pela voz da navegação. Se desativado, mostra apenas o cartão.</string>
@@ -1749,9 +1749,9 @@
         <item quantity="other">Atualizado há %d mins</item>
     </plurals>
     <plurals name="settings_backup_confirm_text">
-        <item quantity="one">As tuas definições passam a ser as do ficheiro (%1$d definição guardada). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
-        <item quantity="many">As tuas definições passam a ser as do ficheiro (%1$d definições guardadas). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
-        <item quantity="other">As tuas definições passam a ser as do ficheiro (%1$d definições guardadas). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
+        <item quantity="one">As suas definições passam a ser as do ficheiro (%1$d definição guardada). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
+        <item quantity="many">As suas definições passam a ser as do ficheiro (%1$d definições guardadas). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
+        <item quantity="other">As suas definições passam a ser as do ficheiro (%1$d definições guardadas). Qualquer definição que o ficheiro tenha por predefinição volta à predefinição. Depois, o Vela reinicia.</item>
     </plurals>
     <string name="settings_trip_share_whole">Nada é cortado, por isso o ficheiro mostra exatamente onde cada viagem começa e acaba.</string>
     <plurals name="countdown_action">
@@ -1765,4 +1765,66 @@
     <string name="mapvm_google_refused">A Google não está a responder às pesquisas neste momento. Tente novamente daqui a um minuto.</string>
     <string name="mapvm_google_refused_open">A Google não está a responder às pesquisas neste momento. Estes resultados vêm de dados de mapa abertos.</string>
     <string name="mapvm_google_refused_none">A Google não está a responder às pesquisas neste momento, e os dados de mapa abertos não têm nada para \"%1$s\".</string>
+    <string name="settings_region_updates_metered_wifi">Incluir Wi-Fi com limite de dados</string>
+    <string name="settings_region_updates_metered_wifi_hint">Atualizar também em redes Wi-Fi marcadas com limite de dados, como a zona Wi-Fi de um telemóvel.</string>
+    <string name="settings_car_route_bar">Barra da estrada à frente no ecrã do carro</string>
+    <string name="settings_car_route_bar_hint">Mostra a barra da estrada à frente no Android Auto, esteja ou não ligada no telemóvel. Num ecrã de carro pequeno fica estreita.</string>
+    <string name="settings_places_source_no_google">A Google está desligada, por isso o mapa usa os dados do Vela. A sua escolha volta quando ligar a Google.</string>
+    <string name="settings_open_soon">Incluir locais que abrem em breve</string>
+    <plurals name="settings_open_soon_hint">
+        <item quantity="one">O filtro Aberto agora também mantém os locais que abrem no próximo %1$d minuto.</item>
+        <item quantity="other">O filtro Aberto agora também mantém os locais que abrem nos próximos %1$d minutos.</item>
+    </plurals>
+    <string name="navservice_car_all_time">Permita a localização sempre para o mapa do carro funcionar com o telemóvel bloqueado.</string>
+    <string name="navservice_car_all_time_action">Permitir</string>
+    <string name="car_all_time_title">Permitir a localização sempre?</string>
+    <string name="car_all_time_body">Quando o carro se liga com o telemóvel bloqueado, o Android só deixa o Vela ver a sua localização se estiver permitida sempre. No ecrã seguinte, escolha \"Permitir sempre\".</string>
+    <string name="car_all_time_continue">Continuar</string>
+    <string name="car_all_time_denied">Sem isto, o mapa do carro não o encontra se o carro se ligar com o telemóvel bloqueado.</string>
+    <string name="car_home_unset">Defina primeiro a Casa no telemóvel</string>
+    <string name="car_work_unset">Defina primeiro o Trabalho no telemóvel</string>
+    <string name="car_save_parking">Guardar estacionamento</string>
+    <string name="car_parking_saved">Estacionamento guardado</string>
+    <string name="car_open_data">Resultados de dados de mapa abertos</string>
+    <string name="car_search_down">A pesquisa não está a funcionar neste momento</string>
+    <string name="car_all_time_row_title">Localização sempre</string>
+    <string name="car_all_time_row_body">Necessária com o telemóvel bloqueado</string>
+    <string name="car_all_time_row_toast">Escolha \"Permitir sempre\" no telemóvel</string>
+    <string name="settings_takeout_notice">locais para %1$s</string>
+    <plurals name="settings_takeout_stopped">
+        <item quantity="one">Importação parada. %1$d local guardado em %2$s.</item>
+        <item quantity="other">Importação parada. %1$d locais guardados em %2$s.</item>
+    </plurals>
+    <string name="car_screen_group">Ecrã do carro</string>
+    <string name="car_phone_group">No telemóvel</string>
+    <string name="car_phone_map_setting">Mostrar também o mapa no telemóvel</string>
+    <string name="car_phone_map_setting_hint">Quando está desligado, o telemóvel mostra a próxima mudança de direção em vez do mapa enquanto um ecrã de carro está ligado, e o mapa do carro fica mais fluido.</string>
+    <string name="car_phone_title">O Vela está no ecrã do carro</string>
+    <string name="car_phone_show_map">Mostrar o mapa aqui</string>
+    <string name="keep_updating_title">Manter o Vela a atualizar</string>
+    <string name="keep_updating_body">Em 2027, o Android vai começar a bloquear as atualizações de apps como o Vela, a menos que uma definição esteja ligada. Ligá-la leva alguns passos e um dia de espera.</string>
+    <string name="keep_updating_show_me">Mostrar como</string>
+    <string name="keep_updating_never">Não lembrar novamente</string>
+    <string name="update_not_installed_title">A atualização não foi instalada</string>
+    <string name="update_not_installed_body">Se o Android a bloqueou, o guia mostra a definição que deixa passar as atualizações.</string>
+    <string name="settings_keep_updating_hint">Em 2027, o Android vai começar a bloquear as atualizações de apps como o Vela, a menos que uma definição nas Opções de programador esteja ligada.</string>
+    <string name="settings_keep_updating_dev_options">Abrir as Opções de programador</string>
+    <string name="settings_keep_updating_dev_off">Ligar as Opções de programador</string>
+    <string name="settings_keep_updating_not_needed">Não há nada a fazer neste telemóvel. Não bloqueia as atualizações de apps como o Vela.</string>
+    <string name="settings_keep_updating_build_number">Toque sete vezes em Número de compilação para ligar as Opções de programador.</string>
+    <string name="settings_route_line_width">Espessura da linha da rota</string>
+    <string name="settings_route_line_width_normal">Normal</string>
+    <string name="settings_route_line_width_thick">Grossa</string>
+    <string name="settings_route_line_width_extra">Muito grossa</string>
+    <string name="settings_route_line_width_hint">Uma linha da rota mais grossa vê-se melhor enquanto conduz.</string>
+    <string name="settings_speed_upcoming">Mostrar as próximas mudanças de limite de velocidade</string>
+    <string name="settings_speed_upcoming_hint">Mostra o próximo limite de velocidade e a distância a que está na sua rota.</string>
+    <string name="settings_speed_upcoming_distance">Distância de antecipação: %1$s</string>
+    <string name="settings_turn_instruction_text">Indicações escritas no cartão de mudança de direção</string>
+    <string name="settings_turn_instruction_text_hint">Desligado, o cartão de mudança de direção no topo da viagem mostra só a seta, a distância, as placas e as faixas; as indicações faladas são à parte e não mudam.</string>
+    <string name="settings_zoom_to_turn_yaw">Rodar na direção da próxima mudança</string>
+    <string name="settings_zoom_to_turn_yaw_hint">O mapa também roda na direção de uma mudança de direção distante e para o lado, por isso a seta deixa de apontar sempre para cima.</string>
+    <string name="drive_options_title">Opções de condução</string>
+    <string name="drive_options_remember">Lembrar para a próxima vez</string>
+    <string name="drive_options_avoiding">A evitar: %1$s</string>
 </resources>

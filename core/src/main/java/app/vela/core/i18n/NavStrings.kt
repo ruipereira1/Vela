@@ -1243,7 +1243,7 @@ object PtPtNavStrings : NavStrings {
         val m = modWord(mod)
         return when (type) {
             "depart" -> if (road != null) "Siga pela $road" else "Inicie a sua rota"
-            "arrive" -> "Você chegou ao seu destino"
+            "arrive" -> "Chegou ao seu destino"
             "turn", "end of road" -> ("Vire $m").trim() + na
             "continue", "new name" -> if (m.isNotBlank() && m != "em frente") ("Mantenha-se $m").trim() + na else "Continue$na"
             "merge" -> "Entre$sentido"
@@ -1279,7 +1279,7 @@ object PtPtNavStrings : NavStrings {
 
     override fun inThen(distancePhrase: String, instruction: String): String = "Em $distancePhrase, $instruction"
 
-    override fun arrived(): String = "Você chegou"
+    override fun arrived(): String = "Chegou"
 
     override fun destinationSide(left: Boolean): String = if (left) "O seu destino fica à esquerda" else "O seu destino fica à direita"
     override fun destinationWillBe(left: Boolean?): String = left?.let { "O seu destino estará ${ptStopSide(it)}" } ?: destinationAhead()
@@ -1287,7 +1287,7 @@ object PtPtNavStrings : NavStrings {
     override fun startNav(firstInstruction: String): String = "A iniciar a navegação. $firstInstruction"
 
     override fun reachedStop(label: String): String =
-        if (label.isNotBlank()) "Você chegou a $label" else "Você chegou à sua paragem"
+        if (label.isNotBlank()) "Chegou a $label" else "Chegou à sua paragem"
 
     private fun ptStopSide(left: Boolean?) = when (left) { true -> "à sua esquerda"; false -> "à sua direita"; null -> "adiante" }
 
@@ -1307,10 +1307,10 @@ object PtPtNavStrings : NavStrings {
     override fun fasterRoute(firstInstruction: String): String = "A selecionar a rota mais rápida. $firstInstruction"
     override fun rerouting(): String = "A recalcular a rota"
     override fun fasterRouteAvailable(minutes: Int): String =
-        if (minutes == 1) "Rota mais rápida disponível, economiza cerca de um minuto"
-        else "Rota mais rápida disponível, economiza cerca de $minutes minutos"
+        if (minutes == 1) "Rota mais rápida disponível, poupa cerca de um minuto"
+        else "Rota mais rápida disponível, poupa cerca de $minutes minutos"
     override fun stopsNotIncluded(): String = "Não foi possível incluir as suas paragens nesta rota. Vou continuar a tentar."
-    override fun leftYourRoute(): String = "Você saiu da sua rota. Vou pelo caminho mais rápido."
+    override fun leftYourRoute(): String = "Saiu da rota. Vou pelo caminho mais rápido."
     override fun destinationAhead(): String = "O seu destino estará adiante"
 
     override fun voiceTest(): String = "A orientação por voz está ativada. Em 400 metros, vire à direita."

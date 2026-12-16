@@ -53,6 +53,9 @@ class NavStringsTest {
         assertEquals(PtBrNavStrings, NavStringsRegistry.forLanguage("pt-br"))
         assertEquals("Vire à esquerda na Rua Augusta", PtPtNavStrings.phrase("turn", "left", "Rua Augusta", null, null, null))
         assertEquals("1 quilómetro", PtPtNavStrings.spokenDistance(1000.0, imperial = false))
+        // European Portuguese guidance has no Brazilian "você" or "economiza".
+        assertEquals("Chegou ao seu destino", PtPtNavStrings.phrase("arrive", null, null, null, null, null))
+        assertEquals("Chegou", PtPtNavStrings.arrived())
         NavStringsRegistry.setLocale(Locale.FRANCE)
         assertEquals(FrNavStrings, NavStringsRegistry.current())
         NavStringsRegistry.setLocale(Locale.US) // reset so other tests see English
